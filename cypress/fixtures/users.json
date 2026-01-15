@@ -1,0 +1,22 @@
+{
+  "validUser": {
+    "email": "usuario@teste.com",
+    "password": "senha123",
+    "name": "Usuario Teste"
+  },
+  "adminUser": {
+    "email": "admin@teste.com",
+    "password": "admin123",
+    "name": "Administrador"
+  },
+  "invalidUser": {
+    "email": "invalido@teste.com",
+    "password": "senhainvalida"
+  },
+  "newUser": {
+    "email": "novo@teste.com",
+    "password": "novaSenha123",
+    "name": "Novo Usuario",
+    "phone": "(11) 99999-9999"
+  }
+}

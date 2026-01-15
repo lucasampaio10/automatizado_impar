@@ -1,0 +1,45 @@
+# Dependências
+node_modules/
+
+# Arquivos de ambiente
+.env
+.env.local
+
+# Relatórios e screenshots
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+allure-results/
+screenshots/
+
+# Aplicativos
+apps/*.apk
+apps/*.app
+apps/*.ipa
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Cache
+.cache/
+.tmp/
+
+# Coverage
+coverage/
+
+# Build
+dist/
+build/

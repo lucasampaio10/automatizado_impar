@@ -1,0 +1,63 @@
+{
+  "users": {
+    "admin": {
+      "email": "admin@teste.com",
+      "password": "admin123",
+      "name": "Administrador",
+      "role": "admin"
+    },
+    "standard": {
+      "email": "usuario@teste.com",
+      "password": "senha123",
+      "name": "Usuário Padrão",
+      "role": "user"
+    },
+    "readonly": {
+      "email": "leitura@teste.com",
+      "password": "leitura123",
+      "name": "Usuário Leitura",
+      "role": "readonly"
+    }
+  },
+  "endpoints": {
+    "users": "/users",
+    "auth": "/auth",
+    "products": "/products",
+    "orders": "/orders"
+  },
+  "expectedResponses": {
+    "success": {
+      "login": ["token", "user", "expiresIn"],
+      "user": ["id", "email", "name", "createdAt"],
+      "paginated": ["data", "page", "limit", "total", "totalPages"]
+    },
+    "errors": {
+      "unauthorized": {
+        "status": 401,
+        "message": "Unauthorized"
+      },
+      "notFound": {
+        "status": 404,
+        "message": "Not Found"
+      },
+      "badRequest": {
+        "status": 400,
+        "message": "Bad Request"
+      }
+    }
+  },
+  "validationRules": {
+    "email": {
+      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$",
+      "maxLength": 255
+    },
+    "password": {
+      "minLength": 6,
+      "maxLength": 100
+    },
+    "name": {
+      "minLength": 2,
+      "maxLength": 100
+    }
+  }
+}
